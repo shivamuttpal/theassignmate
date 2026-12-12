@@ -6,6 +6,7 @@ import {
   Code2,
   FileCheck2,
   Mic,
+  Phone,
   Quote,
   Users,
 } from "lucide-react";
@@ -14,13 +15,14 @@ import {
   BRAND,
   FAQS,
   ICEBREAKER,
-  PRICING,
+  CONTACT,
   SERVICES,
   STEPS,
   TESTIMONIALS,
   waLink,
   type ServiceIcon,
 } from "@/lib/config";
+import Image from "next/image";
 import { WhatsAppIcon } from "./WhatsAppIcon";
 
 const ICONS: Record<ServiceIcon, typeof BookOpen> = {
@@ -184,54 +186,38 @@ export function HowItWorks() {
   );
 }
 
-export function Pricing() {
+export function Contact() {
+  const tel = CONTACT.phone.replace(/[^\d+]/g, "");
   return (
-    <section id="pricing" className="mx-auto max-w-6xl scroll-mt-20 px-4 py-24 sm:px-6">
-      <SectionHeading
-        eyebrow="Pricing"
-        title="Simple, student-friendly pricing"
-        sub="Pay per session or save with a package. Your first session is refundable if it doesn't help."
-      />
-      <div className="grid items-stretch gap-6 md:grid-cols-3">
-        {PRICING.map((p) => (
-          <div
-            key={p.name}
-            className={`relative flex flex-col rounded-3xl p-8 ${
-              p.highlight
-                ? "border-2 border-wa bg-gradient-to-b from-wa/15 to-panel shadow-[0_30px_80px_-30px] shadow-wa/50"
-                : "border border-white/8 bg-panel"
-            }`}
-          >
-            {p.highlight && (
-              <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-wa px-3 py-1 text-xs font-bold text-ink">
-                Best value
-              </span>
-            )}
-            <h3 className="font-display text-lg font-bold">{p.name}</h3>
-            <p className="mt-1 text-sm text-white/55">{p.desc}</p>
-            <p className="mt-6">
-              <span className="font-display text-4xl font-extrabold">{p.price}</span>
-              <span className="text-white/50"> {p.unit}</span>
-            </p>
-            <ul className="mt-6 space-y-3 text-sm">
-              {p.features.map((f) => (
-                <li key={f} className="flex items-center gap-2 text-white/75">
-                  <Check className="h-4 w-4 text-wa" /> {f}
-                </li>
-              ))}
-            </ul>
+    <section id="contact" className="mx-auto max-w-6xl scroll-mt-20 px-4 py-24 sm:px-6">
+      <SectionHeading eyebrow="Contact" title="Talk to me directly" sub="Call or WhatsApp — I usually reply within minutes." />
+      <div className="mx-auto flex max-w-3xl flex-col items-center gap-8 rounded-[2.5rem] border border-white/8 bg-panel p-8 sm:flex-row sm:p-10">
+        <div className="relative h-48 w-48 shrink-0 overflow-hidden rounded-full border-4 border-wa/40 shadow-2xl shadow-wa/20">
+          <Image src={CONTACT.photo} alt={CONTACT.name} fill sizes="192px" className="object-cover object-[50%_40%]" />
+        </div>
+        <div className="text-center sm:text-left">
+          <h3 className="font-display text-3xl font-extrabold">{CONTACT.name}</h3>
+          <p className="mt-1 text-white/55">Founder, {BRAND.fullName}</p>
+          <a href={`tel:${tel}`} className="mt-5 inline-flex items-center gap-2 text-lg font-semibold hover:text-wa">
+            <Phone className="h-5 w-5 text-wa" /> {CONTACT.phone}
+          </a>
+          <div className="mt-6 flex flex-wrap justify-center gap-3 sm:justify-start">
             <a
-              href={waLink(`Hi TheAssignmate! I'm interested in the ${p.name} plan (${p.price} ${p.unit}).`)}
+              href={waLink(ICEBREAKER)}
               target="_blank"
               rel="noopener noreferrer"
-              className={`mt-auto block rounded-full py-3 text-center text-sm font-semibold transition ${
-                p.highlight ? "mt-8 bg-wa text-ink hover:brightness-110" : "mt-8 border border-white/15 hover:bg-white/5"
-              }`}
+              className="inline-flex items-center gap-2 rounded-full bg-wa px-5 py-3 text-sm font-semibold text-ink transition hover:brightness-110"
             >
-              Choose {p.name}
+              <WhatsAppIcon className="h-4 w-4" /> WhatsApp me
+            </a>
+            <a
+              href={`tel:${tel}`}
+              className="inline-flex items-center gap-2 rounded-full border border-white/15 px-5 py-3 text-sm font-semibold transition hover:bg-white/5"
+            >
+              <Phone className="h-4 w-4" /> Call now
             </a>
           </div>
-        ))}
+        </div>
       </div>
     </section>
   );

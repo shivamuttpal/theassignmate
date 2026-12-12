@@ -7,7 +7,7 @@ import {
   FinalCTA,
   Footer,
   HowItWorks,
-  Pricing,
+  Contact,
   Services,
   Stats,
   Testimonials,
@@ -25,9 +25,9 @@ export default function Home() {
         <AmitySection />
         <ProofCarousel />
         <HowItWorks />
-        <Pricing />
         <Testimonials />
         <FAQ />
+        <Contact />
         <FinalCTA />
       </main>
       <Footer />

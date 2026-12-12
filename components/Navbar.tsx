@@ -8,8 +8,8 @@ import { WhatsAppIcon } from "./WhatsAppIcon";
 const LINKS = [
   { href: "#services", label: "Services" },
   { href: "#how", label: "How it works" },
-  { href: "#pricing", label: "Pricing" },
   { href: "#faq", label: "FAQ" },
+  { href: "#contact", label: "Contact" },
 ];
 
 export function Navbar() {

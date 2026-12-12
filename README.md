@@ -3,7 +3,7 @@
 Tutoring, project-mentoring and viva-prep website built with Next.js, Tailwind CSS and lucide-react.
 
 ## Customise
-Everything lives in `lib/config.ts`: WhatsApp number, brand name, services, pricing, FAQs and testimonials.
+Everything lives in `lib/config.ts`: WhatsApp number, brand name, services, contact details, FAQs and testimonials.
 Only add testimonials from real students who agreed to be quoted. The section stays hidden while the list is empty.
 
 ## Run locally

@@ -15,6 +15,13 @@ export const BRAND = {
   siteUrl: "https://theassignmate.vercel.app",
 };
 
+// Contact card shown in the "Contact" section
+export const CONTACT = {
+  name: "Shivam",
+  phone: "+91 74096 28883",
+  photo: "/contact.jpg",
+};
+
 export function waLink(message: string) {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 }
@@ -78,33 +85,6 @@ export const STEPS = [
   { title: "Submit with confidence", desc: "Your work, your understanding — ready for any question asked." },
 ];
 
-export const PRICING = [
-  {
-    name: "Single Session",
-    price: "₹499",
-    unit: "/ hour",
-    desc: "Perfect for clearing doubts or one tricky topic.",
-    features: ["60-min live session", "Session notes shared", "24h WhatsApp follow-up"],
-    highlight: false,
-  },
-  {
-    name: "Project Mentor",
-    price: "₹2,999",
-    unit: "/ project",
-    desc: "Guided support from synopsis to final review.",
-    features: ["5 live mentoring sessions", "Feedback on every draft", "Mock viva included", "Unlimited WhatsApp doubts"],
-    highlight: true,
-  },
-  {
-    name: "Semester Pass",
-    price: "₹7,999",
-    unit: "/ semester",
-    desc: "Ongoing tutoring across all your subjects.",
-    features: ["20 hours of tutoring", "All subjects covered", "Priority scheduling", "Exam-prep sessions"],
-    highlight: false,
-  },
-];
-
 // Only add testimonials from real students who agreed to be quoted.
 // The section stays hidden while this list is empty.
 export const TESTIMONIALS: { quote: string; name: string; course: string }[] = [
@@ -152,62 +132,62 @@ export const AMITY_SUBJECTS = [
 export const PROOFS: { src: string; caption: string; alt: string }[] = [
   {
     src: "/proofs/WhatsApp Image 2026-10-11 at 20.06.03.jpeg",
-    caption: "Gokul Ferose (Amity) — 28.7 / 30 Scored in AMIGO Portal",
+    caption: "28.7 / 30 Scored in AMIGO Portal",
     alt: "WhatsApp screenshot showing Amity student scoring 28.7 out of 30 marks",
   },
   {
     src: "/proofs/WhatsApp Image 2026-10-11 at 20.06.04.jpeg",
-    caption: "Ali Bin Tariq (Amity BCA) — Python Programming & AMIGO Delivery",
+    caption: "Python Programming & AMIGO Delivery",
     alt: "WhatsApp screenshot showing BCA programming project delivery",
   },
   {
     src: "/proofs/WhatsApp Image 2026-10-11 at 20.06.01.jpeg",
-    caption: "Vikas Kumar (Amity MBA) — Full Project & Viva Prep Completed",
+    caption: "Full Project & Viva Prep Completed",
     alt: "WhatsApp screenshot showing MBA project completion and audio confirmation",
   },
   {
     src: "/proofs/WhatsApp Image 2026-10-11 at 20.06.02.jpeg",
-    caption: "Sonam Sharma (Amity) — Stock Market Project & Viva Accepted",
+    caption: "Stock Market Project & Viva Accepted",
     alt: "WhatsApp screenshot confirming financial stock market report completion",
   },
   {
     src: "/proofs/WhatsApp Image 2026-10-11 at 20.06.03 (1).jpeg",
-    caption: "Manav Amity — Urgent Project Started Before Payment & Delivered",
+    caption: "Urgent Project Started Before Payment & Delivered",
     alt: "WhatsApp screenshot showing urgent project started immediately",
   },
   {
     src: "/proofs/WhatsApp Image 2026-10-11 at 20.06.03 (2).jpeg",
-    caption: "Tushar Dahima (Amity) — Full NTCC Project & Viva Prep Call",
+    caption: "Full NTCC Project & Viva Prep Call",
     alt: "WhatsApp screenshot showing viva coaching call and discussion",
   },
   {
     src: "/proofs/WhatsApp Image 2026-10-11 at 20.06.01 (2).jpeg",
-    caption: "Sourav Santra (Amity BBA) — All 4 NTCC Portal Tiles Completed",
+    caption: "All 4 NTCC Portal Tiles Completed",
     alt: "WhatsApp screenshot showing NTCC report submitted and approved",
   },
   {
     src: "/proofs/WhatsApp Image 2026-10-11 at 20.06.00.jpeg",
-    caption: "R. Amity (B.Tech) — Full Working Code & Project Submission",
+    caption: "Full Working Code & Project Submission",
     alt: "WhatsApp screenshot confirming B.Tech code handover and review",
   },
   {
     src: "/proofs/WhatsApp Image 2026-10-11 at 20.06.02 (1).jpeg",
-    caption: "Himanshu Goyal (Amity) — Project Report & Turnitin Plagiarism Check",
+    caption: "Project Report & Turnitin Plagiarism Check",
     alt: "WhatsApp screenshot discussing project evaluation and Turnitin report",
   },
   {
     src: "/proofs/WhatsApp Image 2026-10-11 at 20.06.02 (2).jpeg",
-    caption: "Rishi Amity (MBA) — Direct Portal Login Submission",
+    caption: "Direct Portal Login Submission",
     alt: "WhatsApp screenshot showing direct Amity portal submission",
   },
   {
     src: "/proofs/WhatsApp Image 2026-10-11 at 20.06.01 (1).jpeg",
-    caption: "Naman Garg (Amity) — Major Finance & Investment Platform Report",
+    caption: "Major Finance & Investment Platform Report",
     alt: "WhatsApp screenshot showing major finance research project report",
   },
   {
     src: "/proofs/WhatsApp Image 2026-10-11 at 20.07.31.jpeg",
-    caption: "Sahil Tomar (Amity) — Urgent Submission Delivery & Voice Note",
+    caption: "Urgent Submission Delivery & Voice Note",
     alt: "WhatsApp screenshot confirming urgent deadline delivery",
   },
 ];

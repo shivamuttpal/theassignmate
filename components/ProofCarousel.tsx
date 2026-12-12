@@ -5,6 +5,16 @@ import Image from "next/image";
 import { ChevronLeft, ChevronRight, X, ZoomIn } from "lucide-react";
 import { PROOFS } from "@/lib/config";
 
+// Covers the WhatsApp chat header (avatar + contact name) in every screenshot.
+function NameMask() {
+  return (
+    <span
+      aria-hidden
+      className="pointer-events-none absolute left-[14%] right-[26%] top-[4.5%] h-[6.5%] rounded-full bg-black/70 backdrop-blur-xl"
+    />
+  );
+}
+
 export function ProofCarousel() {
   const track = useRef<HTMLDivElement>(null);
   const [active, setActive] = useState(0);
@@ -52,7 +62,7 @@ export function ProofCarousel() {
       <div className="mx-auto mb-12 max-w-2xl px-4 text-center">
         <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-wa">Student wins</p>
         <h2 className="font-display text-3xl font-extrabold tracking-tight sm:text-4xl">Learning that shows</h2>
-        <p className="mt-4 text-white/60">Shared with permission — names and personal details blurred.</p>
+        <p className="mt-4 text-white/60">Shared with permission — names hidden for privacy.</p>
       </div>
 
       <div className="relative mx-auto max-w-6xl">
@@ -74,6 +84,7 @@ export function ProofCarousel() {
                 aria-label={`Enlarge: ${p.caption}`}
               >
                 <Image src={p.src} alt={p.alt} fill sizes="280px" className="object-cover object-top" />
+                <NameMask />
                 <span className="absolute inset-0 flex items-center justify-center bg-black/0 opacity-0 transition group-hover:bg-black/40 group-hover:opacity-100">
                   <ZoomIn className="h-8 w-8" />
                 </span>
@@ -123,8 +134,12 @@ export function ProofCarousel() {
           <button className="absolute right-5 top-5 rounded-full bg-white/10 p-2" aria-label="Close">
             <X className="h-6 w-6" />
           </button>
-          <div className="relative h-[85vh] w-full max-w-md" onClick={(e) => e.stopPropagation()}>
-            <Image src={PROOFS[lightbox].src} alt={PROOFS[lightbox].alt} fill sizes="448px" className="object-contain" />
+          <div
+            className="relative aspect-[591/1280] w-[min(28rem,39vh,100%)] overflow-hidden rounded-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <Image src={PROOFS[lightbox].src} alt={PROOFS[lightbox].alt} fill sizes="448px" className="object-cover object-top" />
+            <NameMask />
           </div>
         </div>
       )}
