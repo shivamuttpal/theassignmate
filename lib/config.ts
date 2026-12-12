@@ -17,7 +17,7 @@ export const BRAND = {
 
 // Contact card shown in the "Contact" section
 export const CONTACT = {
-  name: "Shivam",
+  name: "Sagar Suyal",
   phone: "+91 74096 28883",
   photo: "/contact.jpg",
 };
