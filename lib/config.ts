@@ -176,11 +176,6 @@ export const PROOFS: { src: string; caption: string; alt: string }[] = [
     alt: "WhatsApp screenshot discussing project evaluation and Turnitin report",
   },
   {
-    src: "/proofs/WhatsApp Image 2026-10-11 at 20.06.02 (2).jpeg",
-    caption: "Direct Portal Login Submission",
-    alt: "WhatsApp screenshot showing direct Amity portal submission",
-  },
-  {
     src: "/proofs/WhatsApp Image 2026-10-11 at 20.06.01 (1).jpeg",
     caption: "Major Finance & Investment Platform Report",
     alt: "WhatsApp screenshot showing major finance research project report",

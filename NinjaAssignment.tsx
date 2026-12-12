@@ -498,49 +498,6 @@ const CHAT_PROOFS = [
     ]
   },
   {
-    id: "amity-rishi",
-    imageUrl: "/proofs/WhatsApp Image 2026-10-11 at 20.06.02 (2).jpeg",
-    theme: "dark",
-    clockTime: "8:01",
-    contactName: "rishi Amity",
-    collegeBadge: "Amity Online • Direct Portal Upload",
-    deliveryTag: "Done in 2 Hours via Portal Login",
-    statusTime: "Today, 2:49 PM",
-    messages: [
-      {
-        sender: "us",
-        text: "Mai abhi thori der me kr dunga\nApni amity ki id pswrd bhej dena",
-        time: "10:53 AM"
-      },
-      {
-        sender: "student",
-        text: "Thik h bro",
-        time: "10:54 AM"
-      },
-      {
-        sender: "student",
-        text: "Rishikesh Chowdhury\nA9921223000878(el)\nrishikesh9@amityonline.com\nAU07•••••••• (Password Hidden)",
-        reaction: "👍",
-        time: "10:54 AM"
-      },
-      {
-        sender: "us",
-        portalPreview: {
-          portalType: "amity-4tiles",
-          isVideo: true,
-          duration: "0:20",
-          studentName: "Rishikesh Chowdhury"
-        },
-        time: "12:49 PM"
-      },
-      {
-        sender: "student",
-        text: "Thanks a lot bro.\nRe exam ka schedule pta h kya aapko?",
-        time: "2:49 PM"
-      }
-    ]
-  },
-  {
     id: "amity-naman",
     imageUrl: "/proofs/WhatsApp Image 2026-10-11 at 20.06.01 (1).jpeg",
     theme: "dark",
